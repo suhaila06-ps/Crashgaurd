@@ -1,0 +1,57 @@
+export const DEFAULT_EMERGENCY = {
+  flag: '🌍',
+  country: 'International',
+  police: '112',
+  ambulance: '112',
+  fire: '112',
+  emergency: '112',
+};
+
+export const EMERGENCY_NUMBERS = {
+  IN: { flag: '🇮🇳', country: 'India', police: '100', ambulance: '108', fire: '101', emergency: '112' },
+  US: { flag: '🇺🇸', country: 'United States', police: '911', ambulance: '911', fire: '911', emergency: '911' },
+  GB: { flag: '🇬🇧', country: 'United Kingdom', police: '999', ambulance: '999', fire: '999', emergency: '112' },
+  AU: { flag: '🇦🇺', country: 'Australia', police: '000', ambulance: '000', fire: '000', emergency: '112' },
+  CA: { flag: '🇨🇦', country: 'Canada', police: '911', ambulance: '911', fire: '911', emergency: '911' },
+  DE: { flag: '🇩🇪', country: 'Germany', police: '110', ambulance: '112', fire: '112', emergency: '112' },
+  FR: { flag: '🇫🇷', country: 'France', police: '17', ambulance: '15', fire: '18', emergency: '112' },
+  JP: { flag: '🇯🇵', country: 'Japan', police: '110', ambulance: '119', fire: '119', emergency: '119' },
+  SG: { flag: '🇸🇬', country: 'Singapore', police: '999', ambulance: '995', fire: '995', emergency: '995' },
+  AE: { flag: '🇦🇪', country: 'UAE', police: '999', ambulance: '998', fire: '997', emergency: '999' },
+  ZA: { flag: '🇿🇦', country: 'South Africa', police: '10111', ambulance: '10177', fire: '10177', emergency: '112' },
+  NG: { flag: '🇳🇬', country: 'Nigeria', police: '112', ambulance: '112', fire: '112', emergency: '112' },
+  KE: { flag: '🇰🇪', country: 'Kenya', police: '999', ambulance: '999', fire: '999', emergency: '112' },
+  BR: { flag: '🇧🇷', country: 'Brazil', police: '190', ambulance: '192', fire: '193', emergency: '112' },
+  MX: { flag: '🇲🇽', country: 'Mexico', police: '911', ambulance: '911', fire: '911', emergency: '911' },
+  PK: { flag: '🇵🇰', country: 'Pakistan', police: '15', ambulance: '115', fire: '16', emergency: '112' },
+  BD: { flag: '🇧🇩', country: 'Bangladesh', police: '999', ambulance: '999', fire: '999', emergency: '112' },
+  LK: { flag: '🇱🇰', country: 'Sri Lanka', police: '119', ambulance: '110', fire: '111', emergency: '112' },
+  NP: { flag: '🇳🇵', country: 'Nepal', police: '100', ambulance: '102', fire: '101', emergency: '112' },
+  PH: { flag: '🇵🇭', country: 'Philippines', police: '117', ambulance: '911', fire: '911', emergency: '911' },
+  ID: { flag: '🇮🇩', country: 'Indonesia', police: '110', ambulance: '118', fire: '113', emergency: '112' },
+  TH: { flag: '🇹🇭', country: 'Thailand', police: '191', ambulance: '1669', fire: '199', emergency: '112' },
+  MY: { flag: '🇲🇾', country: 'Malaysia', police: '999', ambulance: '999', fire: '994', emergency: '112' },
+  CN: { flag: '🇨🇳', country: 'China', police: '110', ambulance: '120', fire: '119', emergency: '120' },
+  EG: { flag: '🇪🇬', country: 'Egypt', police: '122', ambulance: '123', fire: '180', emergency: '112' },
+  SA: { flag: '🇸🇦', country: 'Saudi Arabia', police: '999', ambulance: '997', fire: '998', emergency: '112' },
+  QA: { flag: '🇶🇦', country: 'Qatar', police: '999', ambulance: '999', fire: '999', emergency: '112' },
+  NZ: { flag: '🇳🇿', country: 'New Zealand', police: '111', ambulance: '111', fire: '111', emergency: '112' },
+  IT: { flag: '🇮🇹', country: 'Italy', police: '113', ambulance: '118', fire: '115', emergency: '112' },
+  RU: { flag: '🇷🇺', country: 'Russia', police: '102', ambulance: '103', fire: '101', emergency: '112' },
+  TR: { flag: '🇹🇷', country: 'Turkey', police: '155', ambulance: '112', fire: '110', emergency: '112' },
+  ES: { flag: '🇪🇸', country: 'Spain', police: '091', ambulance: '061', fire: '080', emergency: '112' },
+  PT: { flag: '🇵🇹', country: 'Portugal', police: '112', ambulance: '112', fire: '112', emergency: '112' },
+  SE: { flag: '🇸🇪', country: 'Sweden', police: '112', ambulance: '112', fire: '112', emergency: '112' },
+  NO: { flag: '🇳🇴', country: 'Norway', police: '112', ambulance: '113', fire: '110', emergency: '112' },
+  DK: { flag: '🇩🇰', country: 'Denmark', police: '114', ambulance: '112', fire: '112', emergency: '112' },
+  NL: { flag: '🇳🇱', country: 'Netherlands', police: '112', ambulance: '112', fire: '112', emergency: '112' },
+  BE: { flag: '🇧🇪', country: 'Belgium', police: '101', ambulance: '112', fire: '112', emergency: '112' },
+  CH: { flag: '🇨🇭', country: 'Switzerland', police: '117', ambulance: '144', fire: '118', emergency: '112' },
+  AT: { flag: '🇦🇹', country: 'Austria', police: '133', ambulance: '144', fire: '122', emergency: '112' },
+  GR: { flag: '🇬🇷', country: 'Greece', police: '100', ambulance: '166', fire: '199', emergency: '112' },
+};
+
+export function getEmergencyNumbers(countryCode) {
+  const code = (countryCode || '').toUpperCase();
+  return EMERGENCY_NUMBERS[code] || { ...DEFAULT_EMERGENCY, country: 'International' };
+}

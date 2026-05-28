@@ -1,0 +1,10 @@
+{
+  "name": "CrashGuard",
+  "short_name": "CrashGuard",
+  "description": "Road accident emergency response platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060610",
+  "theme_color": "#e63946",
+  "orientation": "portrait"
+}
